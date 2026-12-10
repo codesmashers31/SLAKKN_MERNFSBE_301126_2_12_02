@@ -1,0 +1,276 @@
+<script>
+  
+
+//   const add = (cb)=>{
+//     console.log("Running");
+
+//     cb()
+    
+//   }
+
+
+//   setTimeout(()=>{
+//     console.log('running');
+    
+//   },1000)
+
+
+ 
+
+
+//   add(()=>{
+
+//     console.log("Callbackfuction");
+    
+
+//   })
+
+
+// const add = (cb)=>{
+    
+// cb(10)
+
+// }
+
+
+// const sum = (value)=>{
+
+// console.log('value',value);
+
+
+// }
+
+// add(sum)
+
+
+
+// console.log('start');
+
+
+// setTimeout(()=>{
+//     console.log('Running');
+//     setTimeout(()=>{
+// console.log('Stop');
+//     },2000)
+// },1000)
+
+
+
+// const myPromise = new Promise((resolve,reject)=>{
+
+//     if(true){
+//         resolve({name:"React"})
+//     }else{
+//         reject('error')
+//     }
+
+// })
+
+// console.log(myPromise);
+
+
+
+// myPromise.then((datas)=>{
+
+//     console.log(datas);
+    
+
+// }).catch((error)=>{
+//     console.log(error);
+    
+// })
+
+
+// const add = async ()=>{
+
+//     try {
+
+//         const datas = await console.log('running');
+        
+        
+//     } catch (error) {
+
+//         console.log(error);
+        
+        
+//     }
+
+// }
+
+
+// console.log(add());
+
+
+// closers
+
+
+// const add = ()=>{
+
+    
+//    let a = 10
+//     const addnew = ()=>{
+//     a++
+//     console.log(a);
+//     }
+
+//     return addnew
+    
+// }
+
+
+
+
+
+// const counter = add()
+
+
+
+
+// counter()
+// counter()
+// counter()
+
+// counter()
+
+
+// const mybacking = (money)=>{
+
+//   let intialBalance = 1000
+
+
+  
+
+
+//   if(money>=intialBalance){
+
+//    console.log('infi');
+
+//    return 
+   
+
+//   }
+//      const withdraw = ()=>{
+
+//        intialBalance -= money
+
+//        console.log(intialBalance);
+       
+
+//   }
+
+  
+
+// return withdraw()
+ 
+
+
+// }
+
+// const backing = mybacking(200)
+
+
+// backing()
+// backing()
+
+
+
+
+
+// const datas = ()=>{
+//     let count = 0
+
+   
+//     const increment = ()=>{
+//         count++
+//         console.log(count);
+        
+//     }
+
+    
+//     return increment
+
+// }
+
+// const counter = datas()
+
+// counter()
+// counter()
+// counter()
+
+
+// const createAcount = ()=>{
+//     let balance = 100
+
+//     const deposite = (amount)=>{
+       
+//         balance +=amount
+
+//         return balance
+
+//     }
+
+//     const withdraw = (amount)=>{
+
+
+//         if(amount >= balance){
+//             return "No balance that much"
+//         }
+
+
+//         balance -=amount
+
+//         return balance
+
+
+//     }
+
+//     const balancedata = ()=>{
+//         return balance
+//     }
+
+
+//     return {deposite,withdraw,balancedata}
+
+
+// }
+
+
+// const showingDatas = createAcount()
+
+
+// console.log(showingDatas.deposite(60000))
+
+// console.log(showingDatas.withdraw(12000))
+
+// console.log(showingDatas.balancedata())
+
+
+
+// const datasGet = async()=>{
+
+//     try {
+//         const res = await fetch("https://dummyjson.com/posts")
+//         const changeDatas = await res.json()
+
+//        const getKey = Object.keys(changeDatas).find((e)=>Array.isArray(changeDatas[e]))
+
+//        console.log(getKey);
+       
+
+//         console.log(changeDatas[getKey]);
+        
+//     } catch (error) {
+
+//         console.log(error);
+        
+        
+//     }
+
+// }
+
+// datasGet()
+
+
+
+
+</script>

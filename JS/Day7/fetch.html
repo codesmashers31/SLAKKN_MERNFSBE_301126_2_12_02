@@ -1,0 +1,49 @@
+
+<section>
+    <div>
+        <button onclick="fetchDatas()">Click to Fetch</button>
+    </div>
+
+    <div id="showing">
+
+    </div>
+</section>
+
+<script>
+    const fetchDatas = async ()=>{
+        try {
+            const res = await fetch("https://dummyjson.com/products")
+            const change = await res.json()
+            //console.log(change.products);
+
+           let show = ""
+          
+           let takevalue = change.products
+
+           takevalue.forEach((e)=>{
+            show  += `<div>
+                 
+                <h2>${e.title}</h2>
+                <p>${e.price}</p>
+                 
+                </div>`
+           })
+
+
+          let datas =  document.getElementById("showing")
+   
+
+          datas.innerHTML = show
+
+            
+        } catch (error) {
+
+            console.log(error);
+            
+            
+        }
+    }
+
+
+    
+</script>
